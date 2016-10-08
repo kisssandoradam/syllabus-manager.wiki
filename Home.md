@@ -8,3 +8,12 @@
 1. In the left side menu select: _Site Administration -> Content -> Curriculum Admin_
 1. Check in everything.
 1. Press the Save button at the bottom of the page.
+
+## Setting up logging
+1. Navigate to Control Panel -> Configuration -> Server Administration.
+1. Select "Log Levels" tab.
+1. Select "Add Category".
+1. Fill the form using the following inputs:
+1. 1. "Logger Name" -> "hu.unideb.inf"
+1. 1. "Log Level" -> "ALL"
+1. Press the Save button.
