@@ -1,5 +1,14 @@
 # Welcome to the Unideb Syllabus Manager Portlet wiki!
 
+## portal-ext.properties
+Put these lines into portal-ext.properties in the root of Liferay installation. If the file doesn't exist, create it. (source: https://web.liferay.com/community/forums/-/message_boards/view_message/42954133)
+
+`browser.launcher.url=`
+
+`hibernate.hbm2ddl.auto=update`
+
+
+
 ## Setting up roles and permissions
 1. Create a new **Site Role** at _Control Panel -> Users -> Roles -> Add -> Site Role_.
 1. In the opening window fill out the form. It is enough to fill out the following field: `Name: Syllabus Manager`
