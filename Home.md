@@ -24,3 +24,11 @@ Put these lines into portal-ext.properties in the root of Liferay installation. 
 1. Select "Add Category".
 1. Fill the form using the following inputs: "Logger Name" -> "hu.unideb.inf", "Log Level" -> "ALL".
 1. Press the Save button.
+
+## Workflow handling
+By deafult a syllabus becomes Approved, beacuse Liferay doesn't automatically enable the workflow for this portlet. To enable it do the following steps:
+1. In the left side menu select the site name (Liferay)
+1. Configuration
+1. Workflow Configuration
+1. In the list edit "model.resource.hu.unideb.inf.model.Syllabus" and set workflow to "Single Approver (Version 1)"
+1. Press Save button and add a Syllabus to see what happens.
