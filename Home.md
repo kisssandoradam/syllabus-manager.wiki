@@ -9,7 +9,7 @@ Put these lines into portal-ext.properties in the root of Liferay installation. 
 
 
 
-## Setting up roles and permissions
+## Set up roles and permissions
 1. Create a new **Site Role** at _Control Panel -> Users -> Roles -> Add -> Site Role_.
 1. In the opening window fill out the form. It is enough to fill out the following field: `Name: Syllabus Manager`
 1. Save the form.
@@ -18,7 +18,7 @@ Put these lines into portal-ext.properties in the root of Liferay installation. 
 1. Check in everything.
 1. Press the Save button at the bottom of the page.
 
-## Setting up logging
+## Set up logging
 1. Navigate to Control Panel -> Configuration -> Server Administration.
 1. Select "Log Levels" tab.
 1. Select "Add Category".
