@@ -1,4 +1,4 @@
-# Welcome to the Unideb Syllabus Manager Portlet wiki!
+# Welcome to the Syllabus Manager wiki!
 
 ## portal-ext.properties
 Put these lines into portal-ext.properties in the root of Liferay installation. If the file doesn't exist, create it. (source: https://web.liferay.com/community/forums/-/message_boards/view_message/42954133)
